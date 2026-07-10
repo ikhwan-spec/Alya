@@ -12,22 +12,23 @@
     <nav class="navbar">
         <div class="logo">Hydro<span>Smart</span></div>
         <ul class="nav-links">
-    <li><a href="index.html">Home</a></li>
-    <li><a href="about.html">About</a></li>
-    <li><a href="features.html">Features</a></li>
-    <li><a href="dashboard.html">Dashboard</a></li>
-    <li><a href="contact.html">Contact</a></li>
-</ul>
+            <li><a href="index.html" class="active">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="features.html">Features</a></li>
+            <li><a href="dashboard.html">Dashboard</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
     </nav>
 
-    <!-- Hero Section (Page 1) -->
+    <!-- Hero Section (Page 1 Content Only) -->
     <header id="home" class="hero">
         <div class="hero-content">
             <h1>Precision Watering.<br>Zero Waste.</h1>
             <p>Automate your ecosystem with IoT-driven soil moisture sensing and real-time weather analytics.</p>
             <div class="hero-buttons">
-                <a href="#dashboard" class="btn btn-primary">Launch Demo</a>
-                <a href="#about" class="btn btn-secondary">Learn More</a>
+                <!-- Fixed: Point these buttons to the real files, not hashes -->
+                <a href="dashboard.html" class="btn btn-primary">Launch Demo</a>
+                <a href="about.html" class="btn btn-secondary">Learn More</a>
             </div>
         </div>
         <div class="hero-video-placeholder">
@@ -35,74 +36,6 @@
             <p>[ Insert Promo Video / Poster Asset Here ]</p>
         </div>
     </header>
-
-    <!-- About System (Page 2) -->
-    <section id="about" class="section">
-        <div class="container">
-            <h2>The Future of Irrigation</h2>
-            <p class="subtitle">Next-generation automation designed to save water, time, and money.</p>
-            <div class="grid-2">
-                <div>
-                    <h3>How It Works</h3>
-                    <p>Our system uses advanced IoT soil sensors to monitor hydration levels in real-time. By syncing with local meteorological data, HydroSmart automatically adjusts watering schedules, ensuring your crops or landscape get exactly what they need—never more, never less.</p>
-                </div>
-                <div class="stats-box">
-                    <div class="stat-card"><strong>40%</strong> <p>Water Saved</p></div>
-                    <div class="stat-card"><strong>24/7</strong> <p>Automated Monitoring</p></div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Features / Specs (Page 3) -->
-    <section id="features" class="section bg-light">
-        <div class="container">
-            <h2>System Features</h2>
-            <div class="grid-3">
-                <div class="card">
-                    <h3>IoT Soil Sensors</h3>
-                    <p>Sub-surface probes measure precise moisture, temperature, and electrical conductivity at the root level.</p>
-                </div>
-                <div class="card">
-                    <h3>Weather Intelligence</h3>
-                    <p>Predictive algorithms skip watering cycles automatically if rain or high humidity is in the forecast.</p>
-                </div>
-                <div class="card">
-                    <h3>Smart Valves</h3>
-                    <p>Cloud-controlled hardware regulates water flow dynamically based on zone-specific requirements.</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Dashboard Preview (Page 4) -->
-    <section id="dashboard" class="section">
-        <div class="container text-center">
-            <h2>Live Cloud Dashboard</h2>
-            <p class="subtitle">Monitor and control your irrigation network from anywhere in the world.</p>
-            <div class="mock-dashboard">
-                <div class="dash-header">System Status: <span class="status-active">Optimal</span></div>
-                <div class="grid-3">
-                    <div class="dash-metric"><h5>Moisture Level</h5><p>68%</p></div>
-                    <div class="dash-metric"><h5>Water Used Today</h5><p>120 Liters</p></div>
-                    <div class="dash-metric"><h5>Next Cycle</h5><p>05:00 AM</p></div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Contact / Support (Page 5) -->
-    <section id="contact" class="section bg-light">
-        <div class="container max-width-md">
-            <h2 class="text-center">Get in Touch</h2>
-            <form class="contact-form" onsubmit="event.preventDefault();">
-                <input type="text" placeholder="Your Name" required>
-                <input type="email" placeholder="Your Email" required>
-                <textarea rows="5" placeholder="Project details or inquiry..." required></textarea>
-                <button type="submit" class="btn btn-primary">Send Request</button>
-            </form>
-        </div>
-    </section>
 
     <footer>
         <p>&copy; 2026 HydroSmart Systems. All rights reserved.</p>
